@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    background-color: #70757A;
+}
+
+.title{
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: #FFFFFF;
+}
+
+#calculator{
+    font-family: Arial;
+    background-color: #202124;
+    max-width: 350px;
+    overflow: hidden;
+    margin-top: 325px;
+}
+
+#display{
+    height: 70px;
+    width: 100%;
+    padding: 15px;
+    font-size: 2.5rem;
+    text-align: left;
+    border: none;
+    background-color: #4D4D4D;
+    color: #FFFFFF;
+}
+
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    padding: 15px;
+}
+
+.B{
+    width: 70px;
+    height: 70px;
+    border-radius: 20px;
+    border: none;
+    background-color: #4D4D4D;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.Clear{
+    display: flex;
+    width: 300px;
+    height: 70px;
+    padding: 0px 25px 10px 25px;
+    
+}
+
+.C{
+    background-color: #AECBFA;
+    height: 70px;
+    width: 300px;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+button:hover{
+    background-color: #AECBFA;
+}
+
+.operator-btn{
+    background-color: #5F6368;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
